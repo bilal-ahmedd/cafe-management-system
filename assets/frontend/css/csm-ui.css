@@ -1,0 +1,1656 @@
+:root {
+
+  --theme-yellow-color: #FFD700;
+  --theme-red-color: #C60000;
+}
+
+/***  Fields Styling ***/
+.csm-form-div {
+  display: flex;
+}
+
+.csm-form-control {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding: 7px 5px;
+}
+
+.csm-form-control>input,
+.csm-form-control>textarea,
+.csm-form-control>select {
+  display: block;
+  width: 100%;
+  height: 45px;
+  border: solid 1px #bbb;
+  transition: all .3s ease;
+  padding: 5px 15px;
+  font-size: 14px;
+  border-radius: 5px;
+  margin-top: 5px;
+}
+
+.csm-form-control>textarea {
+  height: 70px;
+}
+
+.csm-outlet-title {
+  font-size: 18px;
+}
+
+/*********** Table Styling Starts ***********/
+.csm-table {
+  margin: 20px 0;
+  width: 100%;
+  background: transparent;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.csm-table table {
+  width: 99%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: var(--theme-white-color);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.csm-table th,
+.csm-table td {
+  font-size: 14px;
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-table-color);
+}
+
+.csm-table td:first-child {
+  width: auto;
+}
+
+.csm-table th {
+  background-color: var(--theme-color);
+  color: var(--theme-white-color);
+  font-weight: bold;
+  padding: 12px;
+  letter-spacing: 0.6px;
+}
+
+.csm-table tbody tr {
+  border-bottom: 1px solid var(--border-table-color);
+}
+
+.csm-table tbody tr:nth-of-type(even) {
+  background-color: #f9f9f9;
+}
+
+.csm-table tbody tr:last-of-type {
+  border-bottom: none;
+}
+
+.csm-table tbody tr:hover {
+  background-color: #f1f1f1;
+}
+/*********** Table Styling Ends ***********/
+
+/*********** Filters Styling Starts *************/
+.csm-filters{
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  background-color: #f7f7f7;
+  padding: 10px 15px;
+  border-radius: 5px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  margin: 15px 17px 0 0;
+}
+
+
+.csm-filters form {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+}
+
+.csm-filters-div {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.csm-search-div {
+  width: 40%;
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.csm-filters h4 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.csm-filters select,
+.csm-filters input {
+  width: 150px;
+  height: 35px;
+  padding: 0 10px;
+  font-size: 13px;
+  color: #333;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-shadow: none;
+}
+
+.csm-filters input {
+  width: 140px;
+}
+
+.csm-filters option {
+  padding: 10px;
+}
+
+.csm-filters select:focus {
+  border-color: var(--theme-red-color);
+  box-shadow: 0 0 5px #c6000048;
+}
+
+.csm-filters button {
+  height: 35px;
+  width: 150px;
+  font-size: 13px;
+  padding: 0 15px;
+  border-radius: 4px;
+  background-color: var(--theme-yellow-color);
+  color: #000;
+  border: none;
+  cursor: pointer;
+  transition: 0.1s ease;
+}
+
+.csm-filters button:hover {
+  background-color: var(--theme-red-color);
+  color: #fff;
+}
+/*********** Filters Styling Starts *************/
+
+/************** Pagination styling ends here ***************/
+.load-more-btn {
+  width: 15%;
+  outline: none;
+  background-color: var(--theme-yellow-color);
+  padding: 8px 12px;
+  margin: 0 3px;
+  border-radius: 5px;
+  color: var(--theme-light-black-color);
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.3s, color 0.3s;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  border: none;
+  cursor: pointer;
+}
+
+.load-more-btn:hover {
+  background-color: var(--theme-red-color); 
+  color: #fff;
+}
+
+
+.pagination {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 10px;
+}
+.pagination .pagination-btn,
+.pagination #prev, 
+.pagination #first, 
+.pagination #next, 
+.pagination #go-to-page { 
+  background-color: var(--theme-yellow-color);
+  padding: 8px 12px;
+  margin: 0 3px;
+  border-radius: 5px;
+  color: #000;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.3s, color 0.3s;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  border: none;
+  cursor: pointer;
+}
+
+.pagination input {
+  width: 60px;
+  padding: 6px;
+}
+
+.pagination .pagination-btn:focus,
+.pagination #prev:focus, 
+.pagination #first:focus, 
+.pagination #next:focus, 
+.pagination #go-to-page:focus {
+  outline: unset;
+}
+
+.pagination .pagination-btn:hover,
+.pagination #prev:hover, 
+.pagination #first:hover, 
+.pagination #next:hover, 
+.pagination #go-to-page:hover,
+.pagination .pagination-btn.active,
+.pagination #first.active { 
+  background-color: var(--theme-red-color); 
+  color: #fff;
+}
+
+
+.pagination .pagination-btn.active {
+  font-weight: 700;
+}
+.pagination .pagination-btn:disabled,
+.pagination #prev:disabled, 
+.pagination #first:disabled, 
+.pagination #next:disabled {
+  pointer-events: none;
+  background-color: var(--theme-yellow-color);
+  color: #000;
+  opacity: 0.5; 
+}
+
+
+.dashicons, .dashicons-before:before  {
+  font-size: 16px;
+}
+
+.pagination .dashicons-image-rotate,
+.load-more-btn .dashicons-image-rotate {
+  animation: rotateIcon 2s linear infinite;
+  display: inline-block;
+  transform: scaleX(-1);
+}
+
+@keyframes rotateIcon {
+  0% {
+    transform: scaleX(-1) rotate(0deg);
+  }
+  100% {
+    transform: scaleX(-1) rotate(-360deg);
+  }
+}
+
+
+.button-text {
+  display: inline;
+}
+
+.csm-error-log .dashicons-image-rotate {
+  animation: rotateIcon 2s linear infinite;
+  display: inline-block;
+  transform: scaleX(-1);
+}
+
+@keyframes rotateIcon {
+  0% {
+    transform: scaleX(-1) rotate(0deg);
+  }
+  100% {
+    transform: scaleX(-1) rotate(-360deg);
+  }
+}
+
+
+.csm-loader-icon .dashicons-image-rotate {
+  animation: rotateIcon 2s linear infinite;
+  display: inline-block;
+  transform: scaleX(-1);
+}
+
+@keyframes rotateIcon {
+  0% {
+    transform: scaleX(-1) rotate(0deg);
+  }
+  100% {
+    transform: scaleX(-1) rotate(-360deg);
+  }
+}
+/************** Pagination styling ends here ***************/
+
+div.item {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  font-size: 14px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.csm-form-control label {
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.thumbnail-image .size-thumbnail {
+  width: 100px;
+}
+
+.csm-heading {
+  font-weight: 600;
+  padding: 15px 0;
+}
+
+.csm-bottom {
+  padding: 5px 0;
+}
+
+#csm-modal {
+  background: rgba(0, 0, 0, 0.7);
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 11111;
+  display: none;
+}
+
+#csm-modal-form {
+  background: var(--theme-white-color);
+  width: 70%;
+  height: auto;
+  position: relative;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 15px;
+  border-radius: 4px;
+}
+
+#csm-modal-form h2 {
+  margin: 0 0 15px;
+  padding-bottom: 10px;
+  font-weight: 600;
+  text-align: center;
+  font-size: 18px;
+}
+
+#csm-modal-form input[type="text"] {
+  width: 100%;
+}
+
+
+/*** Response Success Message From backend ***/
+#csm-success-message,
+.csm-success-message {
+  display: none;
+  background-color: var(--button-green-color);
+  color: var(--theme-white-color);
+  padding: 5px;
+  text-align: center;
+  border-radius: 3px;
+  margin-top: 5px;
+}
+
+#csm-message,
+.csm-error,
+#csm-success-message-vege,
+#csm-success-message-meat,
+#csm-success-message-access {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: var(--theme-white-color);
+  padding: 10px 18px;
+  text-align: center;
+  border-radius: 3px;
+  width: auto;
+  position: fixed;
+  top: 50px;
+  right: 20px;
+  z-index: 1000;
+}
+
+.csm-error {
+  background-color: var(--button-red-color);
+}
+
+#csm-message,
+#csm-success-message-vege,
+#csm-success-message-meat,
+#csm-success-message-access {
+  background-color: #0eb651;
+}
+
+#csm-message-close,
+.csm-message-close {
+  position: relative;
+  right: 5px;
+  color: #000;
+  background-color: #f8f4f4;
+  padding: 4px 9px 8px 9px;
+  border-radius: 50%;
+  font-size: 19px;
+  font-weight: bold;
+  cursor: pointer;
+
+}
+
+#csm-message-text,
+.csm-message-text {
+  display: block;
+  padding: 0 25px 0 0;
+}
+
+
+/*** Response Error Message From backend ***/
+#csm-error-message,
+.csm-error-message,
+#csm-errors-message {
+  display: none;
+  background-color: var(--button-red-color);
+  color: var(--theme-white-color);
+  padding: 5px;
+  text-align: center;
+  border-radius: 3px;
+  margin-top: 5px;
+}
+
+.csm-records-error {
+  text-align: center;
+}
+
+
+.csm-error-log {
+  text-align: center;
+}
+
+.csm-table-striped>tbody>tr:nth-child(odd)>td,
+.csm-table-striped>tbody>tr:nth-child(odd)>th {
+  background-color: var(--background-white-color);
+}
+
+/*** loading bar in the search button ***/
+.csm-loading {
+  display: none;
+}
+
+.csm-date-filter-input {
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+  padding: 0 5px;
+}
+
+.csm-custom-date-fields {
+  display: flex;
+}
+
+/*** Daily Expense Page ***/
+/*** Daily Expense Header ***/
+.csm_daily_expense_header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  position: sticky;
+  top: 0;
+  background-color: var(--background-light-white-color);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+}
+
+.csm_daily_expense_heading {
+  width: 100%;
+  padding: 8px 0 0 0;
+}
+
+.csm_outlet_dropdown {
+  display: flex;
+  flex-direction: column;
+}
+
+.csm_outlet_dropdown label {
+  font-weight: bold;
+  margin: -5px 0 12px 0;
+}
+
+.csm_outlet_dropdown select {
+  outline: none;
+  background-color: transparent;
+  width: 180px;
+}
+
+.csm_outlet_dropdown select:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+.csm_outlet_dropdown select:focus-visible {
+  outline: none;
+  box-shadow: none;
+}
+
+
+/*** Daily Expense Content Sections ***/
+.csm_daily_expense_content {
+  margin: 0px 0 10px 0;
+  padding: 20px 10px;
+  border: 1px solid #999;
+}
+
+
+/*** Header ***/
+.csm_vegetable_header,
+.csm_meat_header,
+.csm_access_header {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/*** Input/Select field in template form styling for kg/gm ***/
+.csm-input-group {
+  display: flex;
+  flex-direction: row;
+}
+
+.csm-input-group>input {
+  padding: 5px 15px;
+  margin: 5px;
+  width: 53%;
+  height: 45px;
+  border-radius: 5px;
+  border: solid 1px #bbb;
+}
+
+.csm-input-group>select {
+  padding: 5px 15px;
+  width: 50%;
+  height: 45px;
+  border: solid 1px #bbb;
+  border-radius: 5px;
+  margin: 5px 0;
+}
+
+.csm-delievery-vegetable,
+.csm-delievery-meat,
+.csm-delievery-access {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 4px;
+  color: var(--theme-white-color);
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  height: 32px;
+}
+
+.csm-vegetable-content,
+.csm-access-content,
+.csm-meat-content {
+  display: flex;
+}
+
+/*** Total count for daily expense (vegetable, meat, accessories ***/
+.vege-count {
+  margin: 25px 0 15px 0;
+}
+
+tr.total-count {
+  display: flex;
+  justify-content: flex-start;
+  padding: 3px 0;
+  width: 100%;
+  position: relative;
+  right: -978px;
+}
+
+.total-content {
+  white-space: nowrap;
+  width: 1%;
+}
+
+.total-content p {
+  margin: 3px 0;
+  vertical-align: middle;
+}
+
+.vege-count label {
+  font-weight: bold;
+  font-size: 13px;
+  padding: 0 5px;
+}
+
+.vege-count span {
+  font-size: 13px;
+}
+
+/*** Table styling for daily expense ***/
+.csm-meat-fields table,
+.csm-access-fields table,
+.csm-vegetable-fields table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--background-table-color);
+  border-radius: 3px;
+  border: 1px solid var(--border-table-color);
+  margin: 10px 0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  table-layout: fixed;
+}
+
+.csm-meat-fields table thead,
+.csm-access-fields table thead,
+.csm-vegetable-fields table thead {
+  background-color: var(--background-table-thead-color);
+  border-radius: 3px;
+}
+
+.csm-meat-fields table thead th,
+.csm-access-fields table thead th,
+.csm-vegetable-fields table thead th {
+  padding: 10px;
+  text-align: left;
+  font-weight: bold;
+  border-bottom: 2px solid var(--border-table-color);
+  width: auto;
+}
+
+.csm-meat-fields table tbody tr,
+.csm-access-fields table tbody tr,
+.csm-vegetable-fields table tbody tr {
+  transition: background-color 0.3s ease;
+}
+
+.csm-meat-fields table tbody tr:nth-child(odd) td,
+.csm-access-fields table tbody tr:nth-child(odd) td,
+.csm-vegetable-fields table tbody tr:nth-child(odd) td {
+  background-color: var(--background-white-color);
+}
+
+.csm-meat-fields table tbody tr:hover td,
+.csm-access-fields table tbody tr:hover td,
+.csm-vegetable-fields table tbody tr:hover td {
+  background-color: var(--background-table-td-hover);
+}
+
+.csm-meat-fields table td,
+.csm-access-fields table td,
+.csm-vegetable-fields table td {
+  padding: 10px;
+  border-bottom: 1px solid var(--border-table-color);
+  vertical-align: middle;
+  width: auto;
+}
+
+
+/*** Submenu Pages ***/
+/*** Tables of - Vendor/Admin/Order ***/
+.vendor-header h1,
+.csm-admin-header h1 {
+  text-align: center;
+  color: var(--theme-color);
+  background-color: transparent;
+}
+
+.vendor-table,
+.csm-admin-table,
+.csm-order-table {
+  margin: 20px 0;
+  width: 100%;
+  background: var(--theme-white-color);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.vendor-table table,
+.csm-admin-table table,
+.csm-order-table table,
+.csm-menu-table table {
+  width: 99%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: var(--theme-white-color);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.vendor-table th,
+.vendor-table td,
+.csm-admin-table th,
+.csm-admin-table td,
+.csm-order-table th,
+.csm-order-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-table-color);
+}
+
+.vendor-table th:first-child,
+.vendor-table td:first-child,
+.csm-admin-table th:first-child,
+.csm-admin-table td:first-child,
+.csm-order-table th:first-child,
+.csm-order-table td:first-child {
+  width: auto;
+}
+
+.vendor-table th,
+.csm-admin-table th,
+.csm-order-table th{
+  background-color: var(--theme-color);
+  color: var(--theme-white-color);
+  font-weight: bold;
+  padding: 12px;
+}
+
+.vendor-table tbody tr,
+.csm-admin-table tbody tr,
+.csm-order-table tbody tr {
+  border-bottom: 1px solid var(--border-table-color);
+}
+
+.vendor-table tbody tr:nth-of-type(even),
+.csm-admin-table tbody tr:nth-of-type(even),
+.csm-order-table tbody tr:nth-of-type(even) {
+  background-color: #f9f9f9;
+}
+
+.vendor-table tbody tr:last-of-type,
+.csm-admin-table tbody tr:last-of-type,
+.csm-order-table tbody tr:last-of-type {
+  border-bottom: none;
+}
+
+.vendor-table tbody tr:hover,
+.csm-admin-table tbody tr:hover,
+.csm-order-table tbody tr:hover {
+  background-color: #f1f1f1;
+}
+
+
+/*** Modal Boxes in Submenu Pages ***/
+/*** Pages - Vendor/Admin/Demand/Delivery/Order/Daily-Expense ***/
+#csm-vendor-modal,
+#csm-vendor-update-modal,
+#csm-admin-modal,
+#csm-demand-modal,
+#csm-overview-modal,
+#csm-update-demand-modal,
+#csm-admin-update-modal,
+#csm-vegetable-modal,
+#csm-vegetable-insert-modal,
+#csm-meat-insert-modal,
+#csm-access-insert-modal,
+#csm-meat-modal,
+#csm-access-modal,
+#csm-delivery-modal,
+#csm-order-modal,
+#csm-view-order-modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 1100;
+}
+
+#csm-vegetable-insert-modal,
+#csm-meat-insert-modal,
+#csm-access-insert-modal {
+  z-index: 1100;
+}
+
+#csm-vendor-modal-form,
+#csm-vendor-update-modal-form,
+#csm-admin-modal-form,
+#csm-update-demand-modal-form,
+#csm-admin-update-modal-form,
+#csm-vendor-update-form,
+#csm-edit-vegetable-modal,
+#csm-select-vegetable-modal,
+#csm-select-meat-modal,
+#csm-select-access-modal,
+#csm-edit-meat-modal,
+#csm-edit-access-modal,
+#csm-edit-delivery-modal,
+#csm-order-modal-form,
+#csm-demand-modal-form,
+#csm-overview-modal-form,
+#csm-view-order-modal-form {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: var(--theme-white-color);
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  max-width: 400px;
+  width: 90%;
+}
+
+#csm-order-modal-form,
+#csm-demand-modal-form,
+#csm-overview-modal-form,
+#csm-view-order-modal-form {
+  max-width: 800px;
+  width: 90%;
+  max-height: 80%;
+  overflow-y: auto;
+}
+
+#csm-vendor-modal-form h2,
+#csm-vendor-update-modal-form h2,
+#csm-admin-modal-form h2,
+#csm-demand-modal-form h2,
+#csm-overview-modal-form h2,
+#csm-update-demand-modal-form h2,
+#csm-admin-update-modal-form h2,
+#csm-edit-vegetable-modal h2,
+#csm-select-vegetable-modal h2,
+#csm-select-meat-modal h2,
+#csm-select-access-modal h2,
+#csm-edit-meat-modal h2,
+#csm-edit-access-modal h2,
+#csm-edit-delivery-modal h2,
+#csm-vendor-update-form h2,
+#csm-order-modal-form h2,
+#csm-view-order-modal-form h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+#csm-vendor-modal-form p,
+#csm-vendor-update-modal-form p,
+#csm-demand-modal-form p,
+#csm-overview-modal-form p,
+#csm-update-demand-modal-form p,
+#csm-admin-update-modal-form p,
+#csm-edit-vegetable-modal p,
+#csm-select-vegetable-modal p,
+#csm-select-meat-modal p,
+#csm-select-access-modal p,
+#csm-edit-meat-modal p,
+#csm-edit-access-modal p,
+#csm-edit-delivery-modal p,
+#csm-vendor-update-form p,
+#csm-order-modal-form p,
+#csm-view-order-modal-form p {
+  margin-bottom: 15px;
+}
+
+
+/*** insert vegetable in daily expense ***/
+.csm-success-messages {
+  position: relative;
+  bottom: -23px;
+  left: 6px;
+  display: none;
+  background-color: var(--button-green-color);
+  color: var(--theme-white-color);
+  padding: 5px;
+  text-align: center;
+  border-radius: 3px;
+  margin-top: 5px;
+}
+
+
+/*** Order Page ***/
+/*** Order page heading and import button ***/
+.csm-order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 7px 0px;
+}
+
+.csm-header-options {
+  display: flex;
+  padding: 5px;
+}
+
+.csm-order-header h1 {
+  text-align: center;
+  color: var(--theme-color);
+}
+
+.csm-add-food-item {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+}
+
+#csm-view-order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 30px 0 10px;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+#csm-view-order-header span {
+  background-color: #e5e5e5;
+  color: #777;
+  padding: 5px 12px;
+  border-radius: 3px;
+  letter-spacing: 0.8px;
+}
+
+#csm-order-items-table {
+  margin: 20px auto;
+  width: 100%;
+  max-width: 1200px;
+  background: var(--theme-white-color);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+#csm-order-items-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+#csm-order-items-table th,
+#csm-order-items-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-table-color);
+}
+
+#csm-order-items-table th:first-child,
+#csm-order-items-table td:first-child {
+  width: auto;
+}
+
+#csm-order-items-table th {
+  background-color: var(--theme-color);
+  color: var(--theme-white-color);
+  font-weight: bold;
+  padding: 12px;
+}
+
+#csm-order-items-table tbody tr {
+  border-bottom: 1px solid var(--border-table-color);
+}
+
+#csm-order-items-table tbody tr:nth-of-type(even) {
+  background-color: #f9f9f9;
+}
+
+#csm-order-items-table tbody tr:last-of-type {
+  border-bottom: none;
+}
+
+#csm-order-items-table tbody tr:hover {
+  background-color: #f1f1f1;
+}
+
+
+/*** Import Form ***/
+.csm-order-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.csm-import-form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 20px;
+  padding: 20px;
+  border: 1px solid var(--border-table-color);
+  border-radius: 5px;
+  background-color: #f9f9f9;
+}
+
+.csm-import-form input[type="file"] {
+  display: none;
+}
+
+.csm-file-label {
+  background-color: #0073aa;
+  color: var(--theme-white-color);
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.csm-file-label:hover {
+  background-color: #005177;
+}
+
+.csm-import-form input[type="file"] {
+  padding: 5px;
+}
+
+.csm-file-name {
+  margin-top: 10px;
+  font-size: 14px;
+  color: var(--theme-color);
+}
+
+/*** Dashboard Submenu ***/
+/*** - Overview/Demand/AverageSell Options ***/
+.csm-demand-header,
+.csm-average-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.csm-demand-table {
+  margin: 20px auto;
+  width: 100%;
+  max-width: 1200px;
+  background: var(--theme-white-color);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.csm-demand-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.csm-demand-table th,
+.csm-demand-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-table-color);
+}
+
+.csm-demand-table th:first-child,
+.csm-demand-table td:first-child {
+  width: auto;
+}
+
+.csm-demand-table th {
+  background-color: var(--theme-color);
+  color: var(--theme-white-color);
+  font-weight: bold;
+  padding: 12px;
+}
+
+.csm-demand-table tbody tr {
+  border-bottom: 1px solid var(--border-table-color);
+}
+
+.csm-demand-table tbody tr:nth-of-type(even) {
+  background-color: #f9f9f9;
+}
+
+.csm-demand-table tbody tr:last-of-type {
+  border-bottom: none;
+}
+
+.csm-demand-table tbody tr:hover {
+  background-color: #f1f1f1;
+}
+
+
+.custom-select-container {
+  position: relative;
+}
+
+.custom-select-container select {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  width: 100%;
+  margin: 7px 0 0 0;
+  padding: 5px 12px;
+}
+
+.custom-select-container input {
+  position: absolute;
+  top: 7px;
+  left: 6px;
+  border: 1px solid var(--border-grey-color);
+  width: calc(100% - 40px);
+  padding: 4px 12px;
+  border-radius: 0;
+}
+
+.custom-select-container .dropdown-options {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  z-index: 999;
+  max-height: 200px;
+  overflow-y: auto;
+  border: 1px solid var(--border-grey-color);
+  border-top: none;
+  background: var(--theme-white-color);
+  border-radius: 0 0 5px 5px;
+  display: none;
+}
+
+.custom-select-container .dropdown-options.show {
+  display: block;
+}
+
+.csm-demand-filter {
+  padding: 10px 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  width: 45%;
+}
+
+.csm-demand-qty {
+  padding: 0 5px;
+}
+
+.csm-demand-qty h4 {
+  color: #0eb651;
+  margin: 0 0 5px;
+}
+
+#progress-container {
+  display: flex;
+  justify-content: flex-start;
+  padding: 40px 0;
+}
+
+.progress-bar {
+  position: relative;
+  width: 150px;
+  height: 150px;
+  margin: 0 50px;
+}
+
+#circular-progress-bar,
+#most-sold-item-bar {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}
+
+.progressbar-text {
+  position: absolute;
+  width: 100%;
+  text-align: center;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--theme-color);
+}
+
+.progress-bar-text {
+  font-size: 18px;
+}
+
+.progress-bar .progressbar-text {
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--theme-color);
+}
+
+/*** Overview section ***/
+.csm-overview-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 20px;
+  margin: 20px 0;
+  background-color: #f9f9f9;
+}
+
+.csm-dashboard-header {
+  margin-bottom: 20px;
+}
+
+.csm-dashboard-leftside {
+  width: 70%;
+  padding-right: 40px;
+}
+
+.csm-dashboard-rightside {
+  width: 30%;
+  padding-left: 20px;
+  border-left: 1px solid #e9e7e7;
+}
+
+.csm-dasboard-header h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: var(--theme-color);
+}
+
+.csm-dasboard-header h4 {
+  font-size: 16px;
+  margin-bottom: 10px;
+  color: #666;
+}
+
+.csm-dasboard-header p {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #555;
+}
+
+.csm-dasboard-header ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 5px 0;
+}
+
+.csm-dasboard-header li {
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+  font-size: 13px;
+  color: #555;
+}
+
+.csm-dasboard-header .highlight {
+  font-weight: bold;
+}
+
+.csm-dasboard-header .highlight.last-month {
+  color: #ff6600;
+}
+
+.csm-dasboard-header .highlight.current-month {
+  color: #0eb651;
+
+}
+
+.csm-dashboard-graph {
+  padding: 50px;
+}
+
+.csm-outlet-list a {
+  color: var(--theme-light-black-color);
+  font-weight: 700;
+  text-decoration: none;
+
+}
+
+.hidden-element {
+  display: none;
+}
+
+/*** Filters in Average sell Dashboard menu ***/
+.csm-average-filters,
+.csm-outlet-select-wrapper {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  background-color: #f7f7f7;
+  padding: 10px 15px;
+  border-radius: 5px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.csm-outlet-select-wrapper {
+  margin: 15px 17px 0 0;
+}
+
+.csm-outlet-select-wrapper {
+  margin: 10px 18px 15px 0;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.csm-average-filters h4 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.csm-average-filters select, 
+.csm-outlet-select-wrapper select, 
+.csm-average-filters .menu-select .select2-container--default .select2-selection--single {
+  width: 200px;
+  height: 35px;
+  padding: 0 10px;
+  font-size: 13px;
+  color: #333;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-shadow: none;
+}
+
+.csm-average-filters select:focus, 
+.csm-average-filters .menu-select .select2-container--default .select2-selection--single:focus {
+  border-color: var(--theme-yellow-color);
+  box-shadow: 0 0 5px rgba(198, 0, 0, 0.292);
+}
+
+.csm-average-filters .menu-select .select2-container--default .select2-selection--single {
+  border: 1px solid var(--theme-yellow-color);
+  height: 35px;
+  display: flex;
+  align-items: center;
+  border-radius: 4px;
+  padding-left: 10px;
+}
+
+.csm-average-filters #custom-date-fields input[type="date"] {
+  width: 160px;
+  height: 35px;
+  margin-left: 2px;
+  font-size: 13px;
+  padding: 0 10px;
+  border-radius: 4px;
+  border: 1px solid var(--theme-yellow-color);
+}
+
+.csm-average-filters button {
+  height: 35px;
+  font-size: 13px;
+  padding: 0 15px;
+  border-radius: 4px;
+  background-color: var(--theme-yellow-color); 
+  color: #000;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.csm-average-filters button:hover {
+  background-color: #636363;
+  color: #fff;
+}
+
+.csm-average-filters .csm-time-select {
+  display: flex;
+  justify-content: flex-start;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.csm-average-filters .csm-time-select .csm-time-filter {
+  width: 100%;
+}
+
+.csm-average-filters .csm-time-select .custom-date-fields {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  position: relative;
+  padding: 5px 0;
+}
+
+.csm-average-widgets {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.widget {
+  background: #f4f4f4;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  padding: 8px 30px;
+  width: 100%;
+  text-align: center;
+}
+
+.widget span {
+  display: block;
+  font-weight: bold;
+  font-size: 13px;
+  margin: 8px 5px;
+  padding-bottom: 15px;
+}
+
+.widget p {
+  font-size: 13px;
+  color: #333;
+}
+
+/*** Header Styling ***/
+.top-food-items-header {
+  display: flex;
+  justify-content: space-between;
+}
+
+.header-food-item,
+.header-quantity-sold {
+  flex: 1;
+  text-align: left;
+  color: #333;
+}
+
+.header-quantity-sold {
+  text-align: right;
+}
+
+/*** Widget List Styling ***/
+.top-food-items-list {
+  list-style-type: none;
+  padding: 0;
+  margin: -10px 0 0;
+}
+
+.top-food-items-list li {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  color: #333;
+  margin: 0;
+}
+
+.top-food-items-list li:last-child {
+  border-bottom: none;
+}
+
+p.food-item-name {
+  flex: 1;
+  text-align: left;
+  font-weight: 400;
+  line-height: 0px;
+}
+
+p.food-item-quantity {
+  flex: 1;
+  text-align: right;
+  font-weight: 400;
+   line-height: 0px; 
+}
+
+/*** Table template , if table not exist in (template/table-exist.php) ***/
+.csm-para, .csm-para-content {
+  padding: 10px 15px;
+  margin: 10px 10px 0 0;
+  width: 96%;
+  background: var(--theme-white-color);
+}
+
+.csm-para-content {
+  display: none;
+}
+
+.csm-para-content {
+  border-left: 3px solid #00a32a;
+}
+.csm-para {
+  border-left: 3px solid #ff0000;
+}
+
+.csm-para, .csm-para-content {
+  font-size: 13px;
+}
+
+.csm-main-insert-class {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.status-red, .status-green {
+  
+  padding: 5px 10px;
+  border-radius: 15px;
+  color: var(--theme-white-color);
+}
+
+.status-red {
+  background-color: var(--button-red-color);
+}
+
+.status-green {
+  background-color: var(--button-green-color);
+}
+
+.csm-button-div {
+  display: flex;
+  justify-content: flex-end;
+  width: 99%;
+}
+
+
+@media ( max-width: 1150px ) {
+
+  .csm-filters {
+    flex-direction: column;
+  }
+
+  .csm-filters .csm-filters-div,
+  .csm-filters .csm-search-div {
+    padding: 0 20px;
+  }
+
+  .csm-filters select {
+    width: 32%;
+  }
+
+  .csm-filters input {
+    width: 32%;
+  }
+
+  .csm-filters button {
+    width: 32%;
+  }
+
+  .csm-form-control>input, 
+  .csm-form-control>textarea, 
+  .csm-form-control>select {
+    font-size: 11px;
+    padding: 5px 5px;
+  }
+}
+
+@media ( max-width: 980px ) {
+
+  .csm-filters select {
+    width: 49%;
+  }
+
+  .csm-filters input {
+    width: 49%;
+  }
+
+  .csm-filters button {
+    width: 49%;
+  }
+}
+
+@media ( max-width: 760px ) {
+
+  .csm-table {
+    overflow: scroll;
+  }
+
+  .csm-form-div {
+    flex-wrap: wrap;
+  }
+}
+
+@media ( max-width: 560px ) {
+  
+  .csm-filters select {
+    width: 100%;
+  }
+
+  .csm-filters input {
+    width: 100%;
+  }
+
+  .csm-filters button {
+    width: 100%;
+  }
+
+  .csm-form-control label {
+    font-weight: 600;
+    font-size: 12px;
+  }
+
+  .csm-form-control label {
+    font-size: 12px;
+  }
+
+  .csm-filters .csm-search-div {
+    place-items: center;
+  }
+}
+
+
+@media ( max-width: 430px ) {
+  
+  /*** Filters ***/
+  .csm-filters .csm-search-div button {
+    width: 49%;
+  }
+
+  .csm-filters button {
+    font-size: 12px;
+  }
+
+  .csm-filters .csm-search-div {
+    padding: 0;
+    gap: 0 6px;
+  }
+
+  .csm-filters .csm-search-div button {
+    width: 52%;
+  } 
+
+  /*** Table ***/
+  .csm-table th {
+    padding: 7px;
+  }
+
+  .csm-table th, 
+  .csm-table td {
+    font-size: 8px;
+  }
+
+  /*** Pagination ***/
+  .pagination {
+    gap: 5px;
+  }
+
+  .pagination input {
+    width: 40px;
+    padding: 1px 6px;
+  }
+
+  .pagination .pagination-btn, .pagination #prev, .pagination #first, .pagination #next, .pagination #go-to-page {
+    padding: 5px 10px;
+  }
+}

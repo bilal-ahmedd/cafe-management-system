@@ -1,0 +1,728 @@
+/*** expense Add/Update Modal box Styling starts here ***/
+#csm-expense-modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 1050 !important;
+}
+
+#csm-expense-modal-form {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: var(--theme-white-color);
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  max-width: 400px;
+  width: 100%;
+}
+
+#csm-expense-modal-form {
+  max-width: 980px;
+  width: 95%;
+  max-height: 80%;
+  overflow-y: auto;
+}
+
+#csm-expense-modal-form h2,
+#csm-expense-modal-form h1  {
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+#csm-expense-modal-form p{
+  margin-bottom: 15px;
+}
+
+#csm-expense-close-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: var(--background-red-color);
+  color: white;
+  width: 30px;
+  height: 30px;
+  line-height: 30px;
+  text-align: center;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+/*** View Modalbox ***/
+#csm-item-expense-modal,
+#csm-view-expense-modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 1100;
+}
+
+#csm-item-expense-modal-form,
+#csm-view-expense-modal-form {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: var(--theme-white-color);
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  max-width: 400px;
+  width: 90%;
+}
+
+#csm-item-expense-modal-form,
+#csm-view-expense-modal-form {
+  max-width: 1000px;
+  width: 90%;
+  max-height: 80%;
+  overflow-y: auto;
+}
+
+#csm-item-expense-modal-form h2,
+#csm-view-expense-modal-form h2 {
+  font-size: 24px;
+  margin: 0;
+}
+
+#csm-item-expense-modal-form p,
+#csm-view-expense-modal-form p {
+  margin-bottom: 15px;
+}
+
+#csm-view-expense-modal .expense-table {
+  margin: 20px auto;
+  width: 100%;
+  background: var(--theme-white-color);
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  gap: 20px;
+}
+
+#csm-view-expense-modal .expense-table table {
+  width: 99%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: var(--theme-white-color);
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid var(--border-grey-color);
+}
+
+#csm-view-expense-modal .expense-table th,
+#csm-view-expense-modal .expense-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-table-color);
+  line-height: 30px;
+}
+
+#csm-view-expense-modal .expense-table th {
+  color: var(--theme-color);
+  font-weight: bold;
+  padding: 12px;
+  border-right: 1px solid var(--border-grey-color);
+}
+
+#csm-view-expense-modal .expense-table tbody tr {
+  border-bottom: 1px solid var(--border-table-color);
+}
+
+#csm-view-expense-modal .expense-table tbody tr:nth-of-type(even) {
+  background-color: #f9f9f9;
+}
+
+#csm-view-expense-modal .expense-table tbody tr:last-of-type {
+  border-bottom: none;
+}
+
+#csm-view-expense-modal .expense-table tbody tr:hover {
+  background-color: #f1f1f1;
+}
+
+#csm-view-expense-modal-form .expense-table table th {
+  width: 160px;
+}
+
+.expense-details:first-child {
+  width: 100%;
+}
+
+.expense-details:last-child {
+  width: 60%;
+}
+
+#csm-item-expense-close-btn,
+#csm-view-expense-close-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: var(--background-red-color);
+  color: white;
+  width: 30px;
+  height: 30px;
+  line-height: 30px;
+  text-align: center;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+/*** Filters styling ***/
+.csm-expense-filters .csm-filters-div {
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+.csm-item-expense-modal #csm-message {
+  position: sticky;
+  bottom: -25px;
+  left: 300px;
+  display: flex;
+  width: 380px;
+  z-index: 999999;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.94;
+}
+
+.csm-item-expense-modal #csm-message-close {
+  padding: 4px 10px 4px 10px;
+}
+
+.csm-item-expense-modal #csm-message-text {
+  font-size: 14px;
+}
+
+.csm-item-expense-modal .csm-expense-filters {
+  margin: 15px 10px 0 0;
+}
+
+.csm-expense-search-div {
+  width: 100%;
+}
+
+/*** expense Add/Update Modal box Styling starts here ***/
+
+
+.csm-insert-expense,
+.csm-save-items,
+.csm-update-items,
+.csm-insert-delivery {
+  background-color: var(--button-green-color);
+}
+
+.csm-insert-expense,
+.csm-save-items,
+.csm-update-items,
+.csm-insert-delivery,
+.csm-add-expense {
+  border: none;
+  color: var(--theme-white-color);
+  padding: 8px 12px 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.csm-save-items {
+  padding: 7px 15px;
+  font-size: 14px;
+}
+
+.csm-add-expense {
+  background-color: var(--button-red-color);
+}
+
+.csm-insert-delivery {
+  margin-top: 10px;
+}
+
+.csm-add-item-fields {
+  border: none;
+  color: var(--theme-white-color);
+  padding: 8px 12px 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.csm-add-item-fields {
+  background-color: var(--button-orange-color);
+}
+
+.csm-add-item-fields {
+  margin: 0 3px;
+}
+
+.remove_item_fields,
+.update_remove_item_fields {
+  padding: 8px 12px 8px 12px;
+  margin: 1px;
+  border: none;
+  border-radius: 4px;
+  color: var(--theme-white-color);
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  position: relative;
+  height: 45px;
+  top: 29px;
+}
+
+.remove_item_fields,
+.update_remove_item_fields {
+  background-color: var(--button-red-color);
+}
+
+.remove_item_fields:hover,
+.update_remove_item_fields:hover {
+  background-color: var(--red-button-hover);
+}
+
+.csm-disabled {
+  background-color: rgb(139, 139, 139);
+  color: white;
+}
+
+.csm-disabled:hover {
+  background-color: rgb(100, 98, 98);
+  color: white;
+}
+
+.header {
+  text-align: center;
+  padding: 20px 0 10px 0;
+}
+
+.header p {
+  font-size: 14px;
+}
+
+.item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 0 0 0;
+  width: 99%;
+}
+
+
+.record-view-style {
+  position: relative;
+  padding: 20px 0 0 0;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  width: 99%;
+  border-radius: 8px;
+  gap: 10px;
+}
+
+.record-view-style span {
+  font-size: 20px;
+  color: gray;
+  cursor: pointer;
+}
+
+.record-view-style span:active {
+  color: rgb(160, 209, 209);
+}
+
+.csm-expense-table {
+  display: none;
+}
+
+.csm-expense-grid {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.expense-grid-item {
+  background-color: #f8f8f8;
+  border: 1px solid #ddd;
+  padding: 15px 20px 10px 20px;
+  width: 100%;
+  border-radius: 5px;
+  margin: 20px 0 10px 0;
+}
+
+.expense-grid-item h3 {
+  font-size: 0.9em;
+  margin: 0 0 10px;
+}
+
+.expense-grid-item p {
+  font-size: 0.7em;
+  margin: 0;
+}
+
+.list-style-div {
+  display: flex;
+  justify-content: space-between;
+}
+
+.item-list-left {
+  padding: 20px 0;
+  width: 80%;
+}
+
+.item-list-left ul li {
+  list-style: none;
+}
+
+.item-list-right {
+  padding: 20px 0;
+  margin: 0 15px;
+  width: 20%;
+}
+
+.item-list {
+  padding: 0 0 12px 0;
+  list-style: none;
+}
+
+.item-list li {
+  font-size: 0.8em;
+  padding: 5px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.item-list li:last-child {
+  border-bottom: none;
+}
+
+/* Active icons styling */
+.record-view-style .dashicons[active] {
+  color: #0073aa;
+}
+
+.custom_category_name:disabled {
+  border: 1px solid rgb(123, 121, 121);
+}
+
+.desktop-hide {
+  display: none;
+}
+
+.csm-inventory-item-button,
+.csm-insert-items {
+  font-weight: 500;
+  border-radius: 3px;
+  background-color: #fca301;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  padding: 5px 15px;
+}
+
+.csm-insert-items {
+  padding: 8px 15px;
+}
+
+#csm-item-expense-modal .csm-form-control>input, 
+#csm-item-expense-modal .csm-form-control>textarea,
+#csm-item-expense-modal .csm-form-control>select {
+  width: 100%;
+  height: 35px;
+  padding: 0px 15px;
+}
+
+.csm-button-div {
+  gap: 0 10px;
+}
+
+
+.select2-container {
+  z-index: 1060 !important;
+  margin-top: 5px;
+}
+
+.select2-dropdown {
+  z-index: 1061 !important;
+}
+
+.select2-container--open .select2-dropdown {
+  position: absolute !important;
+  top: 27px !important;
+  left: 0 !important;
+}
+
+.item-name.select2-container--default .select2-selection--single {
+  height: 100%;
+  padding: 0.375rem 0.75rem;
+  font-size: 1rem;
+  line-height: 1.5;
+  border: 1px solid #ced4da;
+  border-radius: 0.25rem;
+  box-shadow: none;
+}
+
+.item-name.select2-container .select2-selection--single {
+  height: calc(2.65rem + 2px); 
+  display: flex;
+  align-items: center;
+}
+
+.select2-selection--single {
+  height: calc(2.65rem + 2px) !important;
+  display: flex !important;
+  align-items: center !important;
+}
+
+.select2-selection__rendered {
+  line-height: normal !important;
+}
+
+.select2-container--default .select2-selection--single .select2-selection__arrow {
+  height: 40px !important;
+}
+
+.select2-container--default .select2-selection--single .select2-selection__rendered {
+  font-size: 14px !important;
+  color: #000;
+}
+
+.select2-results__option--selectable {
+  font-size: 14px !important;
+}
+
+
+.total-expense-count {
+  width: 100%;
+}
+
+.csm-expense-button {
+  display: flex;
+  justify-content: center;
+}
+
+@media ( max-width: 1180px ) {
+
+  #csm-expense-modal-form {
+    max-width: 700px;
+  }
+
+  .csm-input-group>input {
+    padding: 5px 8px;
+    margin: 5px 2px;
+    width: 47%;
+    font-size: 12px;
+  }
+
+  .csm-input-group>select {
+    padding: 5px 5px;
+    width: 50%;
+    font-size: 12px;
+  }
+
+}
+
+@media ( max-width: 980px ) {
+
+  .expense-grid-item {
+    width: 100%;
+  }
+
+  .list-style-div {
+    flex-wrap: wrap;
+    flex-direction: column-reverse;
+  }
+
+  .item-list {
+    padding: 0;
+  }
+
+  .item-list-left {
+    padding: 0;
+  }
+  
+  .item-list-right {
+    padding: 12px 0 0px 0;
+    margin: 0;
+  }
+
+  .item-list-left,
+  .item-list-right {
+    width: 100%;
+  }
+
+  .desktop-hide {
+    display: block;
+  }
+
+  .mobile-hide {
+    display: none;
+  }
+
+}
+
+
+@media ( max-width: 760px ) {
+  
+  #csm-expense-modal-form {
+    max-width: 600px;
+    padding: 30px 25px;
+  }
+
+  .csm-form-div {
+    flex-wrap: wrap;
+  }
+
+  .csm-form-control {
+    width: 50%;
+  }
+
+  .item-fields {
+    background-color: #f3f6f8;
+    border-radius: 12px;
+    margin: 0 0 5px 0;
+    padding: 15px 8px;
+  }
+
+  .update_remove_item_fields,
+  .remove_item_fields {
+    top: 0;
+    left: 0;
+    padding: 5px 10px;
+    border-radius: 50%;
+  }
+
+  #csm-expense-modal-form h2, #csm-expense-modal-form h1 {
+    margin-bottom: 20px;
+    font-size: 24px;
+  }
+  #csm-item-expense-modal-form h2 {
+    font-size: 15px;
+  }
+  
+  .csm-save-items {
+    padding: 5px 15px 0 15px;
+    font-size: 10px;
+  }
+
+  .csm-insert-items {
+    font-size: 11px;
+    padding: 5px 15px;
+  }
+  
+}
+
+
+@media ( max-width: 560px ) {
+
+  .csm-expense-filters .csm-filters-div {
+    padding: 0px 20px;
+    gap: 7px 0px;
+  }
+
+  .csm-form-control {
+    width: 100%;
+  }
+
+  .csm-input-group {
+    width: 100%;
+  }
+
+  .csm-form-control label {
+    font-weight: 600;
+    font-size: 12px;
+  }
+
+  .csm-form-control>input, .csm-form-control>textarea, .csm-form-control>select {
+    padding: 10px;
+    font-size: 12px;
+  }
+
+  #csm-item-expense-modal .csm-table table {
+    width: 150%;
+  }
+
+  #csm-item-expense-modal .csm-update-items,
+  #csm-item-expense-modal .csm-edit-items,
+  #csm-item-expense-modal .csm-edit-button,
+  #csm-item-expense-modal .csm-remove-button {
+    padding: 5px 10px;
+  }
+
+  #csm-item-expense-modal .csm-form-control>input, 
+  #csm-item-expense-modal .csm-form-control>textarea, 
+  #csm-item-expense-modal .csm-form-control>select {
+    padding: 0px 5px;
+    font-size: 11px;
+  }
+}
+
+@media ( max-width: 430px ) {
+
+  #csm-view-expense-modal-form h2 {
+    font-size: 17px;
+  }
+
+  #csm-view-expense-modal-form p {
+    font-size: 10px;
+  }
+
+  .csm-expense-filters .csm-filters-div {
+    padding: 0px;
+  }
+
+
+  .csm-insert-expense, .csm-insert-delivery, .csm-add-expense, .csm-add-item-fields {
+    padding: 7px 9px;
+    font-size: 10px;
+  }
+  
+  .item-list li {
+    font-size: 0.6em;
+  }
+
+  .expense-grid-item h3 {
+    font-size: 0.7em;
+  }
+
+  .expense-grid-item p {
+    font-size: 0.5em;
+  }
+
+  #csm-item-expense-modal-form h2, #csm-view-expense-modal-form h2 {
+    font-size: 16px;
+  }
+
+  .item-header {
+    flex-direction: column;
+    gap: 10px 0;
+  }
+
+  #csm-item-expense-modal .csm-table td {
+    padding: 0px 5px;
+  }
+
+  .csm-table .dashicons-cloud-upload:before {
+    content: "\f13b";
+    font-size: 13px;
+  }
+
+  #csm-item-expense-modal .csm-form-control {
+    padding: 0;
+  }
+
+  #csm-item-expense-modal .csm-update-items,
+  #csm-item-expense-modal .csm-edit-items,
+  #csm-item-expense-modal .csm-edit-button,
+  #csm-item-expense-modal .csm-remove-button {
+    padding: 3px 7px;
+  }
+
+  #csm-item-expense-modal-form {
+    padding: 16px;
+  }
+}

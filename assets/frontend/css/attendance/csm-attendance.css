@@ -1,0 +1,355 @@
+:root {
+    --theme-color: #333;
+    --theme-black-color: #000;
+    --theme-light-black-color: #0f0f0f;
+    --theme-white-color: #fff;
+    --theme-yellow-color: #FFD700;
+    --theme-red-color: #C60000;
+  
+    --background-grey-color: #e9ecef;
+    --background-white-color: #f1f8ff;
+    --background-light-white-color: #f0f0f1;
+    --background-red-color: red;
+  
+    --border-grey-color: #ccc;
+    --border-dark-grey-color: #98a2ad;
+    --border-light-blue-color: #66afe9;
+  
+    --button-red-color: rgb(255, 46, 46);
+    --button-green-color: #14a44d;
+    --button-orange-color: #f3b809;
+    --button-blue-color: #008cba;
+  
+    --blue-button-hover: #147fa3;
+    --orange-button-hover: #d89e07;
+    --red-button-hover: #e53935;
+    --green-button-hover: #0f9946;
+  
+    --background-table-color: #f4f7f8;
+    --background-table-thead-color: #eaf0f3;
+  
+    --background-table-td-hover: #e0e7ff;
+  
+    --border-table-color: #ddd;
+  }
+
+  /*********** Modal box Starts ***********/
+  /*** attendance Add/Update Modal box ***/
+  #csm-attendance-modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 1100;
+  }
+  
+  
+  #csm-attendance-modal-form {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: var(--theme-white-color);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    width: 90%;
+  }
+  
+  #csm-attendance-modal-form {
+    max-width: 800px;
+    width: 90%;
+    max-height: 80%;
+    overflow-y: auto;
+  }
+  
+  #csm-attendance-modal-form h2 {
+    margin-bottom: 20px;
+    font-size: 24px;
+  }
+  
+  
+  #csm-attendance-modal-form p {
+    margin-bottom: 15px;
+  }
+  
+  #csm-attendance-close-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: var(--background-red-color);
+    color: white;
+    width: 30px;
+    height: 30px;
+    line-height: 30px;
+    text-align: center;
+    border-radius: 50%;
+    cursor: pointer;
+  }
+  
+  
+  /*** View Modalbox ***/
+  #csm-view-attendance-modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 1100;
+  }
+  
+  #csm-view-attendance-modal-form {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: var(--theme-white-color);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    width: 90%;
+  }
+  
+  #csm-view-attendance-modal-form {
+    max-width: 1000px;
+    width: 90%;
+    max-height: 80%;
+    overflow-y: auto;
+  }
+  
+  #csm-view-attendance-modal-form h2 {
+    margin-bottom: 40px;
+    font-size: 24px;
+  }
+  
+  #csm-view-attendance-modal-form p {
+    margin-bottom: 15px;
+  }
+  
+  #csm-view-attendance-modal .attendance-table {
+    margin: 20px auto;
+    width: 100%;
+    background: var(--theme-white-color);
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    gap: 20px;
+  }
+  
+  #csm-view-attendance-modal .attendance-table table {
+    width: 99%;
+    border-collapse: separate;
+    border-spacing: 0;
+    background: var(--theme-white-color);
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid var(--border-grey-color);
+  }
+  
+  #csm-view-attendance-modal .attendance-table th,
+  #csm-view-attendance-modal .attendance-table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid var(--border-table-color);
+    line-height: 30px;
+  }
+  
+  #csm-view-attendance-modal .attendance-table th {
+    color: var(--theme-color);
+    font-weight: bold;
+    padding: 12px;
+    border-right: 1px solid var(--border-grey-color);
+  }
+  
+  #csm-view-attendance-modal .attendance-table tbody tr {
+    border-bottom: 1px solid var(--border-table-color);
+  }
+  
+  #csm-view-attendance-modal .attendance-table tbody tr:nth-of-type(even) {
+    background-color: #f9f9f9;
+  }
+  
+  #csm-view-attendance-modal .attendance-table tbody tr:last-of-type {
+    border-bottom: none;
+  }
+  
+  #csm-view-attendance-modal .attendance-table tbody tr:hover {
+    background-color: #f1f1f1;
+  }
+  
+  #csm-view-attendance-modal-form .attendance-table table th {
+    width: 160px; 
+  }
+  
+  .attendance-details:first-child {
+    width: 100%;
+  }
+  
+  .attendance-details:last-child {
+    width: 60%;
+  }
+  
+  #csm-view-attendance-close-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: var(--background-red-color);
+    color: white;
+    width: 30px;
+    height: 30px;
+    line-height: 30px;
+    text-align: center;
+    border-radius: 50%;
+    cursor: pointer;
+  }
+  /*********** Modal box Ends ***********/
+  
+  /*** Div with button below search button ***/
+  .csm-attendance-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px 0;
+    width: 100%;
+    overflow: hidden;
+  }
+  
+  /*** Div button for opening the modalbox ***/
+  .csm-add-attendance-button {
+    border: none;
+    color: var(--theme-black-color);
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    background-color:  var(--theme-yellow-color);
+    transition: 0.2s ease;
+  }
+
+  .csm-add-attendance-button:hover {
+    color: var(--theme-white-color);
+    background-color:  var(--theme-red-color)
+  }
+  
+  /*** field disabled in modalbox ***/
+  .no_of_children:disabled {
+    border: 1px solid rgb(176, 171, 171);
+  }
+
+  .leave_reason {
+    display: none;
+  }
+
+.csm-insert-attendance {
+  background-color: var(--button-green-color);
+}
+
+.csm-insert-attendance,
+.csm-add-attendance {
+  border: none;
+  color: var(--theme-white-color);
+  padding: 8px 12px 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.csm-add-attendance {
+  background-color: var(--button-red-color);
+}
+
+.csm-attendance-filters .csm-search-div {
+  width: 100%;
+}
+
+.csm-button-div {
+  display: flex;
+  justify-content: flex-end;
+  width: 100%;
+}
+
+.csm-attendance-table table {
+  width: 100%;
+}
+
+@media ( max-width: 1180px ) {
+
+  #csm-attendance-modal-form {
+    max-width: 700px;
+  }
+}
+
+@media ( max-width: 760px ) {
+  
+  #csm-attendance-modal-form {
+    max-width: 600px;
+    padding: 30px 25px;
+  }
+
+  #csm-attendance-modal-form h2, #csm-attendance-modal-form h1 {
+    margin-bottom: 20px;
+    font-size: 20px;
+  }
+
+  .header {
+    padding: 20px 0 0px 0;
+  }
+
+  .csm-form-control {
+    width: 48%;
+  }
+}
+
+
+@media ( max-width: 560px ) {
+
+  .csm-attendance-filters .csm-filters-div {
+    padding: 0px 47px;
+    gap: 7px 0px;
+  }
+
+  #csm-attendance-modal-form {
+    width: 410px;
+  }
+
+  .csm-form-control label {
+    font-weight: 600;
+    font-size: 12px;
+  }
+
+  .csm-form-control label {
+    font-size: 12px;
+  }
+
+  .csm-form-control {
+    width: 100%;
+  }
+
+}
+
+@media ( max-width: 430px ) {
+
+  #csm-attendance-modal-form {
+    width: 300px;
+    padding: 30px 15px;
+  }
+
+  .csm-insert-attendance, .csm-insert-delivery, .csm-add-attendance, .csm-add-attendance-button, .csm-add-item-fields {
+    padding: 7px 9px;
+    font-size: 10px;
+  }
+
+  .csm-attendance-filters .csm-filters-div, .csm-filters .csm-search-div {
+    padding: 0;
+  }
+
+  .csm-table {
+    width: 96%;
+  }
+  
+}

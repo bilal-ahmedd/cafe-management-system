@@ -1,0 +1,518 @@
+/*** Declared Color Variables ***/
+
+:root {
+    --theme-color: #333;
+    --theme-black-color: #000;
+    --theme-light-black-color: #0f0f0f;
+    --theme-white-color: #fff;
+
+    --background-grey-color: #e9ecef;
+    --background-white-color: #f1f8ff;
+    --background-light-white-color: #f0f0f1;
+    --background-red-color: red;
+
+    --border-grey-color: #ccc;
+    --border-dark-grey-color: #98a2ad;
+    --border-light-blue-color: #66afe9;
+
+    --button-red-color: rgb(255, 46, 46);
+    --button-green-color: #14a44d;
+    --button-orange-color: #f3b809;
+    --button-blue-color: #008cba;
+
+    --blue-button-hover: #147fa3;
+    --orange-button-hover: #d89e07;
+    --red-button-hover: #e53935;
+    --green-button-hover: #0f9946;
+
+    --background-table-color: #f4f7f8;
+    --background-table-thead-color: #eaf0f3;
+
+    --background-table-td-hover: #e0e7ff;
+
+    --border-table-color: #ddd;
+}
+
+/*** Div with button and pagination ***/
+.csm-div-button {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px 0;
+    width: 100%;
+    overflow: hidden;
+  }
+  
+  /*** Inside Div inserting button on leftside for opening the modalbox ***/
+  .csm-add-button {
+    border: none;
+    color: var(--theme-white-color);
+    padding: 8px 12px 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    background-color: var(--button-green-color);
+  }
+  .csm-add-button:hover {
+    background-color: var(--green-button-hover);
+  }
+  
+  /*** Inside Div inserting button on leftside for opening the modalbox ***/
+  .csm-delivery-button {
+    border: none;
+    color: var(--theme-white-color);
+    padding: 8px 12px 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    background-color: var(--button-dark-orange-color);
+  }
+  .csm-delivery-button:hover {
+    background-color: var(--button-dark-orange-hover);
+  }
+  
+  /********** Action Button styling in all tables Starts **********/
+  .csm-button {
+    border: none;
+    padding: 8px 12px 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin: 1px;
+  }
+  
+  /*** Action Edit Button styling in all tables Starts ***/
+  .csm-edit-button {
+    background-color: var(--button-orange-color);
+    color: var(--theme-white-color);
+  }
+  
+  .csm-edit-button:hover {
+    background-color: var(--orange-button-hover);
+  }
+  /*** Action Edit Button styling in all tables Ends ***/
+  
+  /*** Action Remove Button styling in all tables Starts ***/
+  .csm-remove-button {
+    background-color: var(--button-red-color);
+    color: var(--theme-white-color);
+  }
+  
+  .csm-remove-button:hover {
+    background-color: var(--red-button-hover);
+  }
+  /*** Action Remove Button styling in all tables Ends ***/
+  
+  /*** Action View Button styling in all tables Starts ***/
+  .csm-view-button {
+    color: var(--theme-black-color);
+  }
+  /*** Action View Button styling in all tables Ends ***/
+  /********** Action Button styling in all tables Ends **********/
+  
+
+/******** All buttons Styling Here ********/
+
+/*** All Submenus button ***/
+.csm-insert-vendor,
+.csm-update-vendor,
+.add-vendor-button,
+.csm-edit-vendor,
+.csm-save-vendor,
+.csm-add-vendor,
+.csm-remove-vendor,
+.csm-insert-admin,
+.csm-update-admin,
+.csm-add-admin-button,
+.csm-edit-admin,
+.csm-save-admin,
+.csm-remove-admin,
+.csm-add-admin,
+.csm-insert-demand,
+.csm-update-demand,
+.csm-edit-demand,
+.csm-remove-demand,
+.csm-add-demand,
+.csm-add-order-button,
+.csm-add-order,
+.csm-edit-order,
+.csm-save-order,
+.csm-remove-order,
+.csm-view-order,
+.csm-insert-order,
+.csm-update-delivery,
+.csm-update-meat,
+.csm-save-meat,
+.csm-edit-meat,
+.csm-remove-meat,
+.csm-add-meat-field,
+.csm-add-meat-form,
+.csm-update-access,
+.csm-save-access,
+.csm-edit-access,
+.csm-remove-access,
+.csm-add-access-field,
+.csm-add-access-form,
+.csm_add_food_item,
+.csm-import-button,
+.csm-import-submit,
+.update_remove_ingredient {
+    border: none;
+    color: var(--theme-white-color);
+    padding: 8px 12px 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/*** All submenus - add & edit button for color ***/
+.csm-add-vendor,
+.csm-add-admin,
+.csm-edit-vendor,
+.csm-edit-admin,
+.csm-edit-demand,
+.csm_add_food_item,
+.csm-add-order,
+.csm-edit-order,
+.csm-add-demand {
+    background-color: var(--button-orange-color);
+}
+
+.csm-add-vendor,
+.csm-add-meat-form,
+.csm-add-access-form,
+.csm-add-admin {
+    margin: 0 3px;
+}
+
+.csm-add-meat-form,
+.csm-add-access-form {
+    padding: 12px;
+}
+
+
+/*** Modal Box Close Button ***/
+
+#csm-close-btn,
+#csm-add-close-btn {
+    background: var(--background-red-color);
+    color: var(--theme-white-color);
+    width: 30px;
+    height: 30px;
+    line-height: 30px;
+    text-align: center;
+    border-radius: 50%; 
+    cursor: pointer;
+}
+
+#csm-close-btn {
+    position: sticky;
+    bottom: 402px;
+    left: 900px;
+}
+#csm-add-close-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+
+
+/*** Table Action Buttons Styling ***/
+
+.csm-edit-btn,
+.csm-delete-btn {
+    color: var(--theme-white-color);
+    background-color: var(--button-orange-color);
+    border: none;
+    padding: 5px 7px;
+    border-radius: 3px;
+    margin: 1px;
+    width: auto;
+    cursor: pointer;
+}
+
+.csm-edit-btn {
+    background-color: var(--button-orange-color);
+}
+.csm-delete-btn {
+    background-color: var(--button-red-color);
+}
+
+
+/*** Filter Button styling ***/
+.csm-filter-btn {
+    padding: 6px 16px;
+    background-color: var(--button-blue-color);
+    color: var(--theme-white-color);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+    margin: 24px 0 0 0;
+    height: 44px;
+}
+
+.csm-filter-btn:hover {
+    background-color: var(--blue-button-hover);
+}
+
+
+/*** Modal Box close button ***/
+/*** ( vendor, daily-expense, admin,order ) ***/
+#csm-vendor-close-btn,
+#csm-vendor-update-close-btn,
+#csm-admin-close-btn,
+#csm-admin-update-close-btn,
+#csm-demand-close-btn,
+#csm-overview-close-btn,
+#csm-update-demand-close-btn,
+#csm-meat-insert-close-btn,
+#csm-meat-close-btn,
+#csm-access-insert-close-btn,
+#csm-access-close-btn,
+#csm-delivery-close-btn,
+#csm-order-close-btn,
+#csm-view-order-close-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: var(--background-red-color);
+    color: white;
+    width: 30px;
+    height: 30px;
+    line-height: 30px;
+    text-align: center;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+
+
+/*** All Submenus - Edit/Remove/Save/Import Buttons ***/
+.csm-edit-vendor,
+.csm-edit-admin,
+.csm-edit-demand,
+.csm-save-vendor,
+.csm-save-admin,
+.csm-remove-vendor,
+.csm-remove-admin,
+.csm-remove-demand,
+.csm-update-delivery,
+.csm_add_food_item,
+.csm-add-order,
+.csm-edit-order,
+.csm-save-order,
+.csm-remove-order,
+.csm-view-order,
+.csm-import-button,
+.csm-import-submit,
+.csm-add-demand,
+.update_remove_ingredient {
+    color: var(--theme-white-color);
+    transition: background-color 0.3s ease;
+    margin: 1px;
+}
+.csm-import-button {
+    margin: 0 5px;
+}
+
+.csm-view-order {
+    color: var(--theme-black-color);
+}
+
+.csm-edit-vendor,
+.csm-edit-admin,
+.csm-edit-demand,
+.csm_add_food_item,
+.csm-add-order,
+.csm-edit-order,
+.csm-add-demand {
+    margin-right: 5px;
+    padding: 7px 11px 7px 11px;
+}
+
+.csm-remove-vendor,
+.csm-remove-admin,
+.csm-remove-demand,
+.remove_food_item,
+.csm-remove-order,
+.update_remove_ingredient {
+    background-color: var(--button-red-color);
+}
+
+.csm-edit-vendor:hover,
+.csm-edit-admin:hover,
+.csm-edit-demand:hover,
+.csm_add_food_item:hover,
+.csm-add-order:hover,
+.csm-edit-order:hover,
+.csm-add-demand:hover {
+    background-color: var(--orange-button-hover);
+}
+
+.csm-remove-vendor:hover,
+.csm-remove-admin:hover,
+.csm-remove-demand:hover,
+.remove_food_item:hover,
+.csm-remove-order:hover,
+.update_remove_ingredient:hover {
+    background-color: var(--red-button-hover);
+}
+
+.csm-delievery-meat,
+.csm-delievery-access,
+.csm-update-delivery,
+.csm-update-access,
+.csm-save-meat-form,
+.csm-save-access-form,
+.csm-save-vendor,
+.csm-save-admin,
+.csm-save-meat,
+.csm-save-access,
+.csm-save-order,
+.csm-import-submit,
+.csm-insert-vendor,
+.csm-update-vendor,
+.add-vendor-button,
+.csm-insert-admin,
+.csm-update-admin,
+.csm-add-admin-button,
+.csm-insert-demand,
+.csm-update-demand,
+.csm-add-order-button,
+.csm-insert-order,
+.csm-save-expense {
+    background-color: var(--button-green-color);
+}
+
+.csm-delievery-meat:hover,
+.csm-delievery-access:hover,
+.csm-update-meat:hover,
+.csm-update-delivery:hover,
+.csm-update-access:hover,
+.csm-save-meat-form:hover,
+.csm-save-access-form:hover,
+.csm-save-vendor:hover,
+.csm-save-admin:hover,
+.csm-save-meat:hover,
+.csm-save-access:hover,
+.csm-add-order-button:hover,
+.csm-insert-order:hover,
+.csm-save-order:hover,
+.csm-import-submit:hover {
+    background-color: var(--green-button-hover);
+}
+
+
+
+/*** Add Template Form ( remove ) buttons ***/
+.csm-remove-meat-form,
+.csm-save-meat-form,
+.csm-save-access-form,
+.csm-remove-access-form {
+    padding: 8px 12px 8px 12px;
+    margin: 1px;
+    border: none;
+    border-radius: 4px;
+    color: var(--theme-white-color);
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    position: relative;
+    height: 40px;
+    top: 36px;
+}
+
+.remove_food_item {
+    padding: 7px 12px;
+    margin: 1px;
+    border: none;
+    border-radius: 4px;
+    color: var(--theme-white-color);
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    position: relative;
+    height: 40px;
+    top: 16px;
+}
+
+.update_remove_ingredient  {
+    padding: 7px 12px;
+    margin: 1px;
+    border: none;
+    border-radius: 4px;
+    color: var(--theme-white-color);
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    position: relative;
+    height: 40px;
+    top: 32px;
+}
+
+.csm-save-meat-form,
+.csm-save-access-form {
+    margin-bottom: 10px;
+    top: 0;
+}
+
+.csm-save-expense {
+    color: var(--theme-white-color);
+    border: none;
+    padding: 5px 7px;
+    border-radius: 3px;
+    width: auto;
+    cursor: pointer;
+    margin: 1px;
+}
+
+/*** Import Button ***/
+.csm-import-button {
+    background-color: var(--button-blue-color);
+}
+
+.csm-import-button:hover {
+    background-color: var(--blue-button-hover);
+}
+
+/*** Add vendor Button ***/
+.vendor-button,
+.csm-admin-button,
+.csm-order-button {
+    margin: 20px 0;
+    width: 100%;
+    overflow: hidden;
+
+}
+
+/*** Disabled button in ( vendor and daily-expense ) ***/
+#insert_vendor.disabled,
+#insert_admin.disabled,
+.csm-disabled-button,
+.csm-disabled {
+    background-color: gray;
+    color: white;
+}
+
+#insert_vendor.disabled:hover,
+#insert_admin.disabled:hover,
+.csm-disabled-button:hover,
+.csm-disabled:hover {
+    background-color: gray;
+    color: white;
+}
+
+
+@media ( max-width: 430px ) {
+    .csm-edit-button,
+    .csm-remove-button,
+    .csm-view-button {
+        padding: 3px 7px;
+    }
+
+    .dashicons-trash:before {
+        content: "\f182";
+        font-size: 14px;
+    }
+
+    .dashicons-edit:before {
+        content: "\f464";
+        font-size: 14px;
+    }
+}

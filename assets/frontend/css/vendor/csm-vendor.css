@@ -1,0 +1,449 @@
+:root {
+    --theme-color: #333;
+    --theme-black-color: #000;
+    --theme-light-black-color: #0f0f0f;
+    --theme-white-color: #fff;
+  
+    --background-grey-color: #e9ecef;
+    --background-white-color: #f1f8ff;
+    --background-light-white-color: #f0f0f1;
+    --background-red-color: red;
+  
+    --border-grey-color: #ccc;
+    --border-dark-grey-color: #98a2ad;
+    --border-light-blue-color: #66afe9;
+  
+    --button-red-color: rgb(255, 46, 46);
+    --button-green-color: #14a44d;
+    --button-orange-color: #f3b809;
+    --button-blue-color: #008cba;
+    --search-button-color: #0073aa;
+  
+    --blue-button-hover: #147fa3;
+    --orange-button-hover: #d89e07;
+    --red-button-hover: #e53935;
+    --green-button-hover: #0f9946;
+  
+    --background-table-color: #f4f7f8;
+    --background-table-thead-color: #eaf0f3;
+  
+    --background-table-td-hover: #e0e7ff;
+  
+    --border-table-color: #ddd;
+  }
+  
+  
+  .csm-vendor-filters .csm-vendor-search-btn {
+    height: 35px;
+    font-size: 13px;
+    padding: 0 15px;
+    border-radius: 4px;
+    background-color: #0073aa;
+    color: white;
+    border: none;
+    cursor: pointer;
+  }
+  
+  .csm-vendor-filters .csm-vendor-search-btn:hover {
+    background-color: #005885;
+  }
+  
+  .csm-vendor-filters .csm-search-div {
+    width: 100%;
+  }
+
+  
+/*********** Modal box Starts ***********/
+/*** Employee Add/Update Modal box ***/
+#csm-vendor-modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 1100;
+}
+
+
+#csm-vendor-modal-form {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: var(--theme-white-color);
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  max-width: 400px;
+  width: 90%;
+}
+
+#csm-vendor-modal-form {
+  max-width: 800px;
+  width: 90%;
+  max-height: 80%;
+  overflow-y: auto;
+}
+
+#csm-vendor-modal-form h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+
+#csm-vendor-modal-form p {
+  margin-bottom: 15px;
+}
+
+#csm-vendor-close-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: var(--background-red-color);
+  color: white;
+  width: 30px;
+  height: 30px;
+  line-height: 30px;
+  text-align: center;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.csm-add-vendor {
+  border: none;
+  color: var(--theme-white-color);
+  padding: 8px 12px 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.csm-add-vendor {
+  background-color: var(--button-red-color);
+}
+
+/********* Buttons ************/
+
+.csm-insert-vendor,
+.csm-update-payment {
+  border: none;
+  color: var(--theme-white-color);
+  padding: 8px 12px 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.csm-insert-vendor,
+.csm-update-payment {
+  background-color: var(--button-green-color);
+}
+
+.csm-edit-vendor:hover {
+  background-color: var(--orange-button-hover);
+}
+
+.csm-remove-vendor:hover {
+  background-color: var(--red-button-hover);
+}
+
+.csm-insert-vendor:hover {
+  background-color: var(--green-button-hover);
+}
+
+.custom_category_name:disabled {
+  border: 1px solid rgb(123, 121, 121);
+}
+
+/*** View Modalbox ***/
+#csm-payment-vendor-modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 9999;
+}
+
+#csm-payment-vendor-modal-form {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: var(--theme-white-color);
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  max-width: 400px;
+  width: 90%;
+}
+
+#csm-payment-vendor-modal-form {
+  max-width: 1200px;
+  width: 90%;
+  max-height: 80%;
+  overflow-y: auto;
+}
+
+#csm-payment-vendor-modal-form h2 {
+  margin-bottom: 40px;
+  font-size: 24px;
+}
+
+#csm-payment-vendor-modal-form p {
+  margin-bottom: 15px;
+}
+
+
+#csm-payment-vendor-close-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: var(--background-red-color);
+  color: var(--theme-white-color);
+  width: 30px;
+  height: 30px;
+  line-height: 30px;
+  text-align: center;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.csm-vendor-payment-table-content {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  padding: 0;
+}
+
+.csm-vendor-payment-table h4 {
+  margin: 0;
+  padding: 20px 0 10px 0;
+  border-bottom: 1px solid var(--border-grey-color);
+}
+
+.csm-details-row {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 10px;
+}
+
+.csm-details-row h3 {
+  font-size: 14px;
+  letter-spacing: 0.7px;
+  position: relative;
+  color: var(--theme-light-black-color);
+  margin: 12px 0 24px 0;
+}
+
+.csm-details-row h3::after {
+  content: "";
+  position: absolute;
+  bottom: -9px;
+  background-color: var(--search-button-color);
+  width: 24px;
+  height: 2px;
+  margin: 0px 0 0 0;
+  left: 0;
+}
+
+.csm-details-row p {
+  margin: 0;
+}
+
+.csm-details-row p strong {
+  font-weight: bold;
+}
+
+.csm-vendor-payment-table-content-fetching {
+  display: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 170px;
+}
+
+#csm-payment-vendor-modal-form .csm-table {
+  margin: 0;
+}
+
+.csm-payment-button {
+  background-color: #b459c4;
+  color: #fff;
+}
+
+.csm-payment-button:hover {
+  background-color: #863594;
+}
+
+/**** Pagination inside modalbox payments *****/
+.modalbox-pagination {
+  display: flex;
+  align-items: center;
+  justify-content:flex-end;
+  gap: 8px;
+  padding: 25px 10px 0 10px;
+}
+
+.modalbox-pagination .modalbox-pagination-btn,
+.modalbox-pagination #modalbox-prev, 
+.modalbox-pagination #modalbox-first, 
+.modalbox-pagination #modalbox-next, 
+.modalbox-pagination #modalbox-go-to-page { 
+  background-color: var(--theme-white-color);
+  padding: 8px 12px;
+  margin: 0 3px;
+  border-radius: 5px;
+  color: var(--theme-light-black-color);
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.3s, color 0.3s;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  border: none;
+  cursor: pointer;
+}
+
+.modalbox-pagination input {
+  width: 60px;
+}
+
+.modalbox-pagination .modalbox-pagination-btn:hover,
+.modalbox-pagination #modalbox-prev:hover, 
+.modalbox-pagination #modalbox-first:hover, 
+.modalbox-pagination #modalbox-next:hover, 
+.modalbox-pagination #modalbox-go-to-page:hover,
+.modalbox-pagination .modalbox-pagination-btn.active,
+.modalbox-pagination #modalbox-first.active { 
+  background-color: var(--blue-button-hover);
+  color: var(--theme-white-color);
+}
+
+.modalbox-pagination .modalbox-pagination-btn.active {
+  font-weight: 700;
+}
+
+.modalbox-pagination .modalbox-pagination-btn:disabled,
+.modalbox-pagination #modalbox-prev:disabled, 
+.modalbox-pagination #modalbox-first:disabled, 
+.modalbox-pagination #modalbox-next:disabled {
+  pointer-events: none;
+  background-color: var(--theme-white-color);
+  color: var(--theme-light-black-color);
+}
+
+.dashicons, .dashicons-before:before  {
+  font-size: 16px;
+}
+
+.modalbox-pagination .dashicons-image-rotate {
+  animation: rotateIcon 2s linear infinite;
+  display: inline-block;
+  transform: scaleX(-1);
+}
+
+#csm-payment-vendor-modal-form .csm-table input,
+#csm-payment-vendor-modal-form .csm-table select {
+  width: 130px;
+}
+
+.csm-vendor-button {
+  display: flex;
+  justify-content: center;
+}
+
+
+@media ( max-width: 1180px ) {
+
+  .csm-button {
+    padding: 5px 10px;
+  }
+
+  #csm-payment-vendor-modal-form .csm-filters {
+    margin: 0;
+  }
+}
+
+@media ( max-width: 980px ) {
+  .csm-button {
+    padding: 8px 8px;
+  }
+
+  .csm-salary-button {
+    width: 120px;
+  }
+}
+
+@media ( max-width: 760px ) {
+
+  .csm-form-control>input, 
+  .csm-form-control>textarea, 
+  .csm-form-control>select {
+    padding: 5px 15px;
+    font-size: 12px;
+  }
+
+  #csm-payment-vendor-modal-form h2 {
+    margin-bottom: 20px;
+    font-size: 20px;
+  }
+
+  #csm-payment-vendor-modal-form {
+    padding: 25px;
+  }
+}
+
+@media (min-width: 561px) and (max-width: 688px) {
+
+  #csm-payment-vendor-modal-form .csm-filters button,
+  #csm-payment-vendor-modal-form .csm-filters input, 
+  #csm-payment-vendor-modal-form .csm-filters select {
+    width: 48%;
+  }
+}
+
+
+@media ( max-width: 560px ) {
+
+  .csm-form-control label {
+    font-weight: 600;
+    font-size: 12px;
+  }
+
+  .csm-form-control label {
+    font-size: 12px;
+  }
+
+  .csm-update-payment {
+    padding: 5px 10px;
+  }
+
+  .csm-form-control {
+    width: 100%;
+  }
+}
+
+@media ( max-width: 430px ) {
+
+  #csm-payment-vendor-modal-form {
+    width: 300px;
+  }
+
+  .csm-table {
+    width: 96%;
+  }
+
+  #csm-payment-vendor-modal-form h2 {
+    font-size: 14px;
+  }
+
+  
+  #csm-payment-vendor-modal-form p {
+    font-size: 12px;
+  }
+
+  .csm-update-payment { 
+  padding: 3px 7px;
+  }
+}

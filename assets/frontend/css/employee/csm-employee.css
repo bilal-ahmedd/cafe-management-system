@@ -1,0 +1,563 @@
+:root {
+  --theme-color: #333;
+  --theme-black-color: #000;
+  --theme-light-black-color: #0f0f0f;
+  --theme-white-color: #fff;
+  --theme-yellow-color: #FFD700;
+  --theme-red-color: #C60000;
+
+  --background-grey-color: #e9ecef;
+  --background-white-color: #f1f8ff;
+  --background-light-white-color: #f0f0f1;
+  --background-red-color: red;
+
+  --border-grey-color: #ccc;
+  --border-dark-grey-color: #98a2ad;
+  --border-light-blue-color: #66afe9;
+
+  --button-red-color: rgb(255, 46, 46);
+  --button-green-color: #14a44d;
+  --button-orange-color: #f3b809;
+  --button-blue-color: #008cba;
+
+  --blue-button-hover: #147fa3;
+  --orange-button-hover: #d89e07;
+  --red-button-hover: #e53935;
+  --green-button-hover: #0f9946;
+
+  --background-table-color: #f4f7f8;
+  --background-table-thead-color: #eaf0f3;
+
+  --background-table-td-hover: #e0e7ff;
+
+  --border-table-color: #ddd;
+}
+
+/*********** Modal box Starts ***********/
+/*** Employee Add/Update Modal box ***/
+#csm-employee-modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 1100;
+  margin: 0;
+}
+
+
+#csm-employee-modal-form {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: var(--theme-white-color);
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  max-width: 400px;
+  width: 90%;
+}
+
+#csm-employee-modal-form {
+  max-width: 800px;
+  width: 90%;
+  max-height: 80%;
+  overflow-y: auto;
+}
+
+#csm-employee-modal-form h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+
+#csm-employee-modal-form p {
+  margin-bottom: 15px;
+}
+
+#csm-employee-close-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: var(--background-red-color);
+  color: white;
+  width: 30px;
+  height: 30px;
+  line-height: 30px;
+  text-align: center;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+
+/*** View Modalbox ***/
+#csm-salary-employee-modal,
+#csm-view-employee-modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 1100;
+  margin: 0;
+}
+
+#csm-salary-employee-modal {
+  z-index: 9999;
+}
+
+#csm-salary-employee-modal-form,
+#csm-view-employee-modal-form {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: var(--theme-white-color);
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  max-width: 400px;
+  width: 90%;
+}
+
+#csm-salary-employee-modal-form,
+#csm-view-employee-modal-form {
+  max-width: 1000px;
+  width: 90%;
+  max-height: 80%;
+  overflow-y: auto;
+}
+
+#csm-salary-employee-modal-form {
+  max-width: 1200px;
+}
+
+#csm-salary-employee-modal-form h2,
+#csm-view-employee-modal-form h2 {
+  margin-bottom: 40px;
+  font-size: 24px;
+}
+
+#csm-salary-employee-modal-form p,
+#csm-view-employee-modal-form p {
+  margin-bottom: 15px;
+}
+
+#csm-salary-employee-modal-form p {
+  font-size: 14px;
+}
+
+#csm-view-employee-modal .employee-table {
+  margin: 20px auto;
+  width: 100%;
+  background: var(--theme-white-color);
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  gap: 20px;
+}
+
+#csm-view-employee-modal .employee-table table {
+  width: 99%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: var(--theme-white-color);
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid var(--border-grey-color);
+}
+
+#csm-view-employee-modal .employee-table th,
+#csm-view-employee-modal .employee-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-table-color);
+  line-height: 30px;
+  font-size: 14px;
+}
+
+#csm-view-employee-modal .employee-table th {
+  color: var(--theme-color);
+  font-weight: bold;
+  padding: 12px;
+  border-right: 1px solid var(--border-grey-color);
+}
+
+#csm-view-employee-modal .employee-table tbody tr {
+  border-bottom: 1px solid var(--border-table-color);
+}
+
+#csm-view-employee-modal .employee-table tbody tr:nth-of-type(even) {
+  background-color: #f9f9f9;
+}
+
+#csm-view-employee-modal .employee-table tbody tr:last-of-type {
+  border-bottom: none;
+}
+
+#csm-view-employee-modal .employee-table tbody tr:hover {
+  background-color: #f1f1f1;
+}
+
+#csm-view-employee-modal-form .employee-table table th {
+  width: 160px; 
+}
+
+.employee-details:first-child {
+  width: 100%;
+}
+
+.employee-details:last-child {
+  width: 60%;
+}
+
+#csm-salary-employee-close-btn,
+#csm-view-employee-close-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: var(--background-red-color);
+  color: white;
+  width: 30px;
+  height: 30px;
+  line-height: 30px;
+  text-align: center;
+  border-radius: 50%;
+  cursor: pointer;
+}
+/*********** Modal box Ends ***********/
+
+/*** Div with button below search button ***/
+.csm-employee-button {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 20px 0;
+  width: 100%;
+  overflow: hidden;
+}
+
+/*** Div button for opening the modalbox ***/
+.csm-add-employee-button {
+  border: none;
+  color: var(--theme-black-color);
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  background-color:  var(--theme-yellow-color);
+  transition: 0.2s ease;
+}
+
+.csm-add-employee-button:hover {
+  color: var(--theme-white-color);
+  background-color:  var(--theme-red-color)
+}
+
+/*** field disabled in modalbox ***/
+.no_of_children:disabled {
+  border: 1px solid rgb(176, 171, 171);
+}
+
+.csm-insert-employee, 
+.csm-add-employee,
+.update-paid,
+.amount-paid {
+  border: none;
+  color: var(--theme-white-color);
+  padding: 8px 12px 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.update-paid,
+.amount-paid,
+.csm-insert-employee {
+  background-color: var(--button-green-color);
+}
+
+.update-paid {
+  width: 60px;
+  padding: 4px 8px;
+}
+
+.amount-paid {
+  width: 70px;
+  padding: 6px 12px;
+}
+
+.csm-add-employee {
+  background-color: var(--button-red-color);
+}
+
+.csm-button-div {
+  display: flex;
+  justify-content: flex-end;
+  width: 100%;
+}
+
+.csm-employee-filters .csm-search-div {
+  width: 100%;
+}
+
+.csm-employee-table table {
+  width: 100%;
+}
+
+.csm-header {
+  text-align: center;
+  padding: 20px 0 10px 0;
+}
+
+#csm-employee-modal-form h2, #csm-employee-modal-form h1 {
+  font-size: 24px;
+  padding: 10px 0 20px 0;
+}
+
+.csm-employee-salary-table {
+  width: 100%;
+}
+
+.csm-employee-salary-table-content {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  padding: 10px 0;
+}
+
+.csm-employee-salary-table h4 {
+  margin: 0;
+  padding: 20px 0 10px 0;
+  font-size: 14px;
+  border-bottom: 1px solid var(--border-grey-color);
+}
+
+.csm-details-row {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 10px;
+}
+
+.csm-details-row h3 {
+  font-size: 14px;
+  position: relative;
+  color: var(--theme-light-black-color);
+  margin: 12px 0 24px 0;
+}
+
+.csm-details-row h3::after {
+  content: "";
+  position: absolute;
+  bottom: -9px;
+  background-color: var(--search-button-color);
+  width: 24px;
+  height: 2px;
+  margin: 0px 0 0 0;
+  left: 0;
+}
+
+.csm-details-row p {
+  margin: 0;
+}
+
+.csm-details-row p strong {
+  font-weight: bold;
+}
+
+.csm-employee-salary-table-content-fetching {
+  display: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 170px;
+}
+
+#csm-salary-employee-modal-form .csm-table {
+  margin: 0;
+}
+
+.csm-salary-button {
+  background-color: #b459c4;
+  color: #fff;
+}
+.csm-salary-button:hover {
+  background-color: #863594;
+}
+
+#csm-employee-modal-form h3 {
+  padding: 20px 0;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+#csm-view-employee-modal-form h4 {
+  font-size: 18px;
+  margin: 10px 0;
+}
+
+@media ( max-width: 1180px ) {
+
+  #csm-employee-modal-form {
+    max-width: 700px;
+  }
+
+  .csm-button {
+    padding: 5px 10px;
+  }
+
+  #csm-salary-employee-modal-form .csm-filters {
+    margin: 0;
+  }
+}
+
+@media ( max-width: 980px ) {
+  .csm-button {
+    padding: 8px 8px;
+  }
+
+  .csm-salary-button {
+    width: 120px;
+  }
+
+  #csm-view-employee-modal .employee-table {
+    flex-direction: column;
+  }
+
+  .employee-details:last-child {
+    width: 100%;
+  }
+}
+
+@media ( max-width: 760px ) {
+  
+  #csm-employee-modal-form {
+    max-width: 600px;
+    padding: 30px 30px;
+  }
+
+  #csm-employee-modal-form h2, #csm-employee-modal-form h1 {
+    font-size: 20px;
+  }
+
+  #csm-employee-modal-form .csm-form-control {
+    width: 100%;
+  }
+
+  .csm-form-control>input, 
+  .csm-form-control>textarea, 
+  .csm-form-control>select {
+    padding: 5px 15px;
+    font-size: 12px;
+  }
+
+  #csm-employee-modal-form h3 {
+    font-size: 16px;
+  }
+
+  .csm-employee-table .csm-button {
+    width: 100%;
+  }
+  #csm-salary-employee-modal-form h2, #csm-view-employee-modal-form h2 {
+    margin-bottom: 20px;
+    font-size: 20px;
+  }
+
+  #csm-view-employee-modal-form h4 {
+    font-size: 16px;
+  }
+
+  #csm-salary-employee-modal-form {
+    padding: 25px;
+  }
+
+  .csm-employee-salary-table-content {
+    flex-direction: column;
+  }
+}
+
+@media (min-width: 561px) and (max-width: 688px) {
+
+  #csm-salary-employee-modal-form .csm-filters button,
+  #csm-salary-employee-modal-form .csm-filters input, 
+  #csm-salary-employee-modal-form .csm-filters select {
+    width: 48%;
+  }
+}
+
+
+@media ( max-width: 560px ) {
+
+  .csm-employee-filters .csm-filters-div {
+    padding: 0px 47px;
+    gap: 7px 0px;
+  }
+
+  #csm-employee-modal-form {
+    width: 410px;
+  }
+
+  .csm-form-control label {
+    font-weight: 600;
+    font-size: 12px;
+  }
+
+  .csm-form-control label {
+    font-size: 12px;
+  }
+
+  .csm-form-control {
+    width: 100%;
+  }
+
+  #csm-view-employee-modal .employee-table th, #csm-view-employee-modal .employee-table td {
+    font-size: 12px;
+    padding: 8px;
+  }
+}
+
+@media ( max-width: 430px ) {
+
+  #csm-employee-modal-form {
+    width: 300px;
+    padding: 30px 15px;
+  }
+
+  .csm-insert-employee, .csm-insert-delivery, .csm-add-employee, .csm-add-employee-button, .csm-add-item-fields {
+    padding: 7px 9px;
+    font-size: 10px;
+  }
+
+  .csm-employee-filters .csm-filters-div, .csm-filters .csm-search-div {
+    padding: 0;
+  }
+
+  .csm-table {
+    width: 96%;
+  }
+
+  #csm-employee-modal-form h2, #csm-employee-modal-form h1 {
+    margin-bottom: 20px;
+    font-size: 14px;
+  }
+
+  #csm-view-employee-modal-form .employee-table table th {
+    width: 130px;
+  }
+
+  #csm-salary-employee-modal-form h2 {
+    font-size: 14px;
+  }
+
+  .csm-details-row h3,
+  .csm-employee-salary-table h4 {
+    font-size: 12px;
+  }
+  
+  #csm-salary-employee-modal-form p {
+    font-size: 12px;
+  }
+}

@@ -1,0 +1,97 @@
+/*** Declared Color Variables ***/
+
+:root {
+  --theme-color: #333;
+  --theme-black-color: #000;
+  --theme-light-black-color: #0f0f0f;
+  --theme-white-color: #fff;
+
+  --background-grey-color: #e9ecef;
+  --background-white-color: #f1f8ff;
+  --background-light-white-color: #f0f0f1;
+  --background-red-color: red;
+
+  --border-grey-color: #ccc;
+  --border-dark-grey-color: #98a2ad;
+  --border-light-blue-color: #66afe9;
+
+  --button-red-color: rgb(255, 46, 46);
+  --button-green-color: #14a44d;
+  --button-orange-color: #f3b809;
+  --button-blue-color: #008cba;
+
+  --blue-button-hover: #147fa3;
+  --orange-button-hover: #d89e07;
+  --red-button-hover: #e53935;
+  --green-button-hover: #0f9946;
+
+  --background-table-color: #f4f7f8;
+  --background-table-thead-color: #eaf0f3;
+
+  --background-table-td-hover: #e0e7ff;
+
+  --border-table-color: #ddd;
+}
+
+.csm-insert-checkbox label {
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.csm-insert-checkbox input {
+  margin: 0 5px 0 0;
+}
+/************** ADD/Update Modalbox Styling Ends Here **************/
+
+/************** Remove Ingredient Button Styling starts Here **************/
+.remove_ingredient {
+  border: none;
+  color: var(--theme-white-color);
+  padding: 8px 12px 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin: 1px;
+}
+
+.remove_ingredient {
+  background-color: var(--button-red-color);
+}
+
+.remove_ingredient:hover {
+  background-color: var(--red-button-hover);
+}
+
+.remove_ingredient {
+  padding: 8px 12px 8px 12px;
+  margin: 1px;
+  border: none;
+  border-radius: 4px;
+  color: var(--theme-white-color);
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  position: relative;
+  height: 40px;
+  top: 36px;
+}
+
+.remove_ingredient {
+  top: 32px;
+}
+/************** Remove Ingredient Button Styling ends Here **************/
+
+.csm-add-ingredient-fields {
+  border: none;
+  color: var(--theme-white-color);
+  padding: 8px 12px 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.csm-add-ingredient-fields {
+  background-color: var(--button-orange-color);
+}
+
+.csm-add-ingredient-fields {
+  margin: 0 3px;
+}
